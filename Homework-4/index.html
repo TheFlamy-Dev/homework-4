@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,54 +10,42 @@
     <form>
       <fieldset>
         <h2>Ваши личные данные</h2>
-        <label>
-          <div>
-            Ваше имя
-            <input type="text" name="firs-name" placeholder="Имя" required />
-          </div>
-          <div>
-            Ваш возраст
-            <input
-              type="number"
-              min="1"
-              max="150"
-              name="age"
-              placeholder="Возраст"
-              required
-            />
-          </div>
-          <div>
-            Ваш номер телефона
-            <input
-              type="tel"
-              name="tel"
-              placeholder="Номер телефона"
-              required
-            />
-          </div>
-          <div>
-            Ваша почта
-            <input type="email" name="email" placeholder="Почта" required />
-          </div>
-          <div>
-            <label>Сообщение</label>
-            <textarea
-              name="message"
-              placeholder="Ваше сообщение"
-              required
-            ></textarea>
-          </div>
-          <label>
-            <input
-              class="checkbox"
-              type="checkbox"
-              name="rules agreement"
-              required
-            />
-            <span>Я принимаю правила</span>
-          </label>
-          <button>Отправить</button>
+        <label class="field">
+          Ваше имя
+          <input type="text" name="first-name" placeholder="Имя" required />
         </label>
+        <label class="field">
+          Ваш возраст
+          <input
+            type="number"
+            min="1"
+            max="150"
+            name="age"
+            placeholder="Возраст"
+            required
+          />
+        </label>
+        <label class="field">
+          Ваш номер телефона
+          <input type="tel" name="tel" placeholder="Номер телефона" required />
+        </label>
+        <label class="field">
+          Ваша почта
+          <input type="email" name="email" placeholder="Почта" required />
+        </label>
+        <label class="field">
+          Сообщение
+          <textarea
+            name="message"
+            placeholder="Ваше сообщение"
+            required
+          ></textarea>
+        </label>
+        <label class="rules">
+          <input type="checkbox" name="rules" required />
+          <span>Я принимаю правила</span>
+        </label>
+        <button type="submit">Отправить</button>
       </fieldset>
     </form>
   </body>
